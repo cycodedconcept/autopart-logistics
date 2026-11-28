@@ -65,6 +65,10 @@ const DashboardView: React.FC<{ today: string }> = ({ today }) => {
 
       <div className="px-4 pb-4 lg:px-6 xl:p-0">
         <LiveActivity items={buildActivity(data?.jobs)} />
+        <select>
+          <option>me</option>
+          <option>you</option>
+        </select>
       </div>
     </div>
   );
