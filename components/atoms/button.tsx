@@ -14,7 +14,7 @@ const Button: React.FC<ButtonProps> = ({
     "inline-flex items-center justify-center font-medium rounded transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed";
 
   const variantStyles: Record<ButtonVariant, string> = {
-    primary: "bg-aorange text-white hover:opacity-10 hover:text-white hover:border hover:border-aorange focus:ring-aorange",
+    primary: "bg-aorange text-white hover:opacity-60 hover:text-white hover:border hover:border-aorange focus:ring-aorange",
     secondary:
       "bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-500",
     danger: "bg-red-600 text-white hover:bg-red-700 focus:ring-red-500",
